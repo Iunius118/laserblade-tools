@@ -37,7 +37,7 @@ public class NeoForgePlatformHelper implements IPlatformHelper {
 
     @Override
     public <V, T extends V> ModObjectRegistry<V, T> createModObjectRegistry(Registry<V> registry, String namespace) {
-        return new NeoForgeModObjectRegistry<>(DeferredRegister.create(registry, namespace), namespace);
+        return new NeoForgeModObjectRegistry<>(DeferredRegister.create(registry.key(), namespace), namespace);
     }
 
     @Override
