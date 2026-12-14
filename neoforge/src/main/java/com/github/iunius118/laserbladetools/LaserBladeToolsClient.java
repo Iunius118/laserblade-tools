@@ -34,6 +34,6 @@ public class LaserBladeToolsClient {
     }
 
     private void onRegisterRenderPipelinesEvent(RegisterRenderPipelinesEvent event) {
-        event.registerPipeline(ModRenderTypes.UNLIT_TRANSLUCENT_PIPELINE);
+        event.registerDynamicPipelines((r, c) -> r.registerOit(ModRenderTypes.UNLIT_TRANSLUCENT_PIPELINE));
     }
 }
