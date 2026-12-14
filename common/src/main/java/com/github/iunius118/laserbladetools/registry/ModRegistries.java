@@ -7,11 +7,14 @@ import com.github.iunius118.laserbladetools.menu.ModMenuTypes;
 import com.github.iunius118.laserbladetools.platform.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
 public class ModRegistries {
+    public static ModRegistryObject<MenuType<?>> COLORIZER;
+
     private static ModRegistryObject<Item> LB_SWORD;
 
     public static void registerGameObjects() {
@@ -36,7 +39,7 @@ public class ModRegistries {
         // Menus
         Services.PLATFORM.createModObjectRegistry(BuiltInRegistries.MENU, Constants.MOD_ID)
                 .registerObjects(r -> {
-                    r.register(Constants.MenuTypes.COLORIZER, () -> ModMenuTypes.COLORIZER);
+                    COLORIZER = r.register(Constants.MenuTypes.COLORIZER, () -> ModMenuTypes.COLORIZER);
                 });
         // Creative mode tabs
         Services.PLATFORM.createModObjectRegistry(BuiltInRegistries.CREATIVE_MODE_TAB, Constants.MOD_ID)

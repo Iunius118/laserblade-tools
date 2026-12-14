@@ -1,6 +1,5 @@
 package com.github.iunius118.laserbladetools.data;
 
-import com.github.iunius118.laserbladetools.Constants;
 import com.github.iunius118.laserbladetools.block.ModBlocks;
 import com.github.iunius118.laserbladetools.item.LaserBladeToolColor;
 import com.github.iunius118.laserbladetools.item.ModItems;
@@ -29,7 +28,7 @@ import java.util.function.Consumer;
 public class ModModelProvider extends ModelProvider {
 
     public ModModelProvider(PackOutput output) {
-        super(output, Constants.MOD_ID);
+        super(output);
     }
 
     @Override

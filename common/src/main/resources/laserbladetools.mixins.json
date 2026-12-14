@@ -7,6 +7,7 @@
   "client": [
     "client.BakedQuadMaterialInfoAccessor",
     "client.CuboidItemModelWrapperUnbakedMixin",
+    "client.RenderPipelinesInvoker",
     "client.RenderTypeInvoker"
   ],
   "server": [],
