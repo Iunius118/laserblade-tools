@@ -47,6 +47,10 @@ public class Constants {
         }
     }
 
+    public static class MenuScreens {
+        public static final String COLORIZER = "colorizer";
+    }
+
     public static class CreativeModeTabs {
         public static final ResourceKey<CreativeModeTab> MAIN = createKey("main");
 
