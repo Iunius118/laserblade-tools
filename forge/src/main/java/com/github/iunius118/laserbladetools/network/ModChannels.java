@@ -9,6 +9,7 @@ public class ModChannels {
     public static final Channel<CustomPacketPayload> PAYLOAD_CHANNEL = ChannelBuilder
             .named(CommonClass.modLocation("payload"))
             .networkProtocolVersion(0)
+            .optionalServer()   // Allow clients to connect to servers that don't have the mod installed
             .payloadChannel()
             .play()
             .serverbound()
