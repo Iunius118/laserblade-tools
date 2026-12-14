@@ -56,7 +56,7 @@ public class ColorizerMenu extends AbstractContainerMenu {
         this.resultContainer = new ResultContainer();
 
         // Input slot
-        addSlot(new Slot(inputContainer, 0, INPUT_SLOT_X, INPUT_SLOT_Y) {
+        addSlot(new Slot(inputContainer, 0, INPUT_SLOT_X, INPUT_SLOT_Y, Slot.Section.INPUT) {
             @Override
             public boolean mayPlace(ItemStack itemStack) {
                 // Accept only laser blade tools
@@ -65,7 +65,7 @@ public class ColorizerMenu extends AbstractContainerMenu {
         });
 
         // Output slot
-        addSlot(new Slot(resultContainer, 0, OUTPUT_SLOT_X, OUTPUT_SLOT_Y) {
+        addSlot(new Slot(resultContainer, 0, OUTPUT_SLOT_X, OUTPUT_SLOT_Y, Slot.Section.RESULT) {
             @Override
             public boolean mayPlace(ItemStack stack) {
                 return false;

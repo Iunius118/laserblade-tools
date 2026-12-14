@@ -1,7 +1,5 @@
 package com.github.iunius118.laserbladetools.item;
 
-import net.minecraft.util.Mth;
-
 public enum LaserBladeToolColor {
     WHITE(0xFFFFFFFF, 0xFFF9FFFE, "white"),
     ORANGE(0xFFFFA500, 0xFFF9801D, "orange"),
@@ -40,7 +38,7 @@ public enum LaserBladeToolColor {
 
     public static LaserBladeToolColor get(int index) {
         final LaserBladeToolColor[] values = LaserBladeToolColor.values();
-        return values[Mth.clamp(index, 0, values.length - 1)];
+        return values[Math.clamp(index, 0, values.length - 1)];
     }
 
     public int bladeColor() {
